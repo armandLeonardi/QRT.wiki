@@ -148,7 +148,7 @@ It select the more profitable one by computing the profitable ratio:
 
 $$R = max\\{\frac{price_i}{duraction_i} \\}_{t, t^{'}}$$
 as
-$$\forall i \in \[1, N\]$$
+$$i \in \[1, N\]$$
 
 
 ## Future propositions
