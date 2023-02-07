@@ -181,3 +181,14 @@ The most efficient algorithm for this type of problem was the heuristic approach
 
  $$S_k = \sum_{i=1}^{N} \frac{price_i}{duraction_i} $$
 
+k-th individual
+- Only select the 20% with the highest score
+- Generate children from this sub selected list of individuals with two operations:
+    - randomly choose two individuals (the parents) and cross sub parts of them in order to 'create' a child composed in part by each parents.
+    - randomly update a contract (1 became 0 and 0 became 1)
+- repeat previous actions until the score continue to increase.
+
+This is just a draft of heuristic approach, of course we can take in account many other constraint.
+
+
+
