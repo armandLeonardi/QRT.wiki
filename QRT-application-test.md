@@ -95,8 +95,8 @@ This command will launch the API. You can now,
 ### POST request
 
 Two possibilites are allow:
-- for light payload;
-- for heavy payload (more than 10k contracts).
+- for light payloads: directly copy/paste the bellow url directly on a browser.
+- for heavy payloads (more than 10k contracts).
 
 But, in all cases, you must use the bellow url:
 
@@ -111,8 +111,29 @@ http://127.0.0.1:8080/spaceship/optimize?contracts=[{name:Contract1,start:0,dura
 
 And, the web server should be return this:
 
+![Basic result](https://github.com/armandLeonardi/QRT/blob/main/img/qrt_result.png)
 
-#### Main.py script configuration
+#### Heavy payloads
+
+Web browser are not design to work with to much long url. Nevertheless, you can request QRT endpoint by using "request' python module:
+
+```{python}
+import json
+import datetime
+import requests
+
+# load your payload as list of dictionaries
+contracts = json.load(open(r"my_path/../my_heavy_payload.json", 'r', encoding='utf8'))
+
+# execute your POST request
+start = datetime.datetime.now()
+response = requests.post(f"http://127.0.0.1:8080/spaceship/optimize?contracts={contracts}", timeout=300)
+end = datetime.datetime.now()
+print(end - start)  # display time elapse
+print(response.json())  # display the result (same as return on you browser)
+
+```
+
 
 ## Details
 
