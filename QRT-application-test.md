@@ -160,8 +160,17 @@ Of course a long selection windows reduce the global income but also reduce the 
 
 As show previous schema, we accept the first path P1 was less profitable than the second path P+1+P2+P3 in order to gain computing time.
 
-## Future propositions
+## Discussion and future propositions
+
+Of course previous algorithm isn't the most graceful but we can easily work on computing time with only one parameter: the windows width.
+Othewise We can imagine a variable windows width in order to sometime choose the closet contract, if no one of contracts on the sub list really standout from the others.
 
 ### Multithreading
 
+An other solution, only technical, could be too parallelized computing with multithreading.
+The idea was to cut the main list of contract and compute the most optimized sub path and concatenate results.
+
 ### Heuristic approach
+
+The most efficient algorithm for this type of problem was the heuristic approach. In other word,
+
