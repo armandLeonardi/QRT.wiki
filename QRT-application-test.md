@@ -146,7 +146,7 @@ But, for large payloads, the computing was too long. Then you can drive the comp
 In other way the algorithm no just focus on 2 or 3 closest contracts but on 10, 50 or whatever next future fares.
 It select the more profitable one by computing the profitable ratio like:
 
-$r=\frac{price}{duraction}$
+$$P_r=\frac{price}{duraction}$$
 
 
 ## Future propositions
