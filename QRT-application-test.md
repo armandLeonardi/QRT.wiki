@@ -170,7 +170,14 @@ Othewise We can imagine a variable windows width in order to sometime choose the
 An other solution, only technical, could be too parallelized computing with multithreading.
 The idea was to cut the main list of contract and compute the most optimized sub path and concatenate results.
 
+![](https://github.com/armandLeonardi/QRT/blob/main/img/qrt_schema2.png)
+
 ### Heuristic approach
 
-The most efficient algorithm for this type of problem was the heuristic approach. In other word,
+The most efficient algorithm for this type of problem was the heuristic approach. In other word, we propose an individual look of paths as binary vector.
+
+- Firstly we generate a population of $N$ vectors with binaries values. 1 mean : contract was honored, 0 contract was reject.
+- We compute a score for each of them wit the folling equation (this an simple example):
+
+ $$S_k = \sum_{i=1}^{N} \frac{price_i}{duraction_i} $$
 
