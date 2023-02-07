@@ -140,7 +140,7 @@ You should get the result on you python shell
 But, whats really happend under the hood ?
 
 The main problem, particulary for heavy payloads, is to optimize the income against a computing time.
-For light payload, we can selected the first contract (min start date) and when it finish, select the closet with the highest income.
+For light payload, we can selected the first contract (min start date) and when it finish, select the closet with the highest income and again.
 
 But, for large payloads, the computing was too long. Then you can drive the computing time with a 'selection windows'.
 In other way the algorithm no just focus on 2 or 3 closest contracts but on 10, 50 or whatever next future fares.
@@ -154,7 +154,7 @@ And, when the next contract was selected, all past contracts or contract with a 
 
 What are the consequence of a selection windows ?
 
-Of course a selection windows reduce the global income but also reduce the computing time. We choose to select the more profitable contract on a short sub list of contract even if an sub-path as localy more profitable.
+Of course a long selection windows reduce the global income but also reduce the computing time. We choose to select the more profitable contract on a short sub list of contract even if an sub-path as localy more profitable.
 
 ![](https://github.com/armandLeonardi/QRT/blob/main/img/qrt_schema.png)
 
