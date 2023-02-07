@@ -1,6 +1,6 @@
 ## Introduction
 
-The Git repo is a technical test in order to apply as data Core developer to QRT compangy.
+The following Git repo is a technical test in order to apply as data Core developer to QRT compangy.
 
 It's simulate a little spaceship which need too select a fare in a list of contracts in order to maximize it's income.
 
@@ -26,12 +26,71 @@ Then, your fare path an total income was:
 ```
 
 
-
 ## Using
 
-```{python}
+### Web server
 
+First, you need to launch the web server in order to open the endpoint '/spaceship/optimize'.
+Before, please fill correctly the following configuration file
+
+```{python}
+{
+    "verbose": false,
+    "debug": false,
+    "formated": false,
+    "target_script": "/my_path/../QRT/main_rental.py",
+    "target_script_config": "/my_path/../QRT/config/main_config.json",
+    "route": "/spaceship/optimize",
+    "host": "127.0.0.1",
+    "port": "8080"
+}
 ```
+| Key                  | Description                                         |
+|----------------------|-----------------------------------------------------|
+| verbose              | True/False, if you want to display details          |
+| debug                | True/False, if you want to display more details     |
+| formated             | True/False, in order to have a strict displaying    |
+| target_script        | script should be launch to solve the rental problem |
+| target_script_config | require configuration for previous script           |
+| route                | endpoint of the api                                 |
+| host                 | host to launch the api                              |
+| port                 | port to launch the api                              |
+
+#### Main.py script configuration
+
+You also need to fill the a configuration the main python script as below example:
+```{python}
+{
+    "datetime_format": "%d/%m/%y %H:%M:%S",
+    "encoding_format": "utf8",
+    "verbose": false,
+    "debug": false,
+    "formated": true,
+    "path_log_folder" : "/my_path/../QRT/logs",
+    "windows": 1000
+}
+```
+
+| Key             | Description                                      |
+|-----------------|--------------------------------------------------|
+| verbose         | True/False, if you want to display details       |
+| debug           | True/False, if you want to display more details  |
+| formated        | True/False, in order to have a strict displaying |
+| datetime_format | display system time format                       |
+| path_log_folder | folder where save logs                           |
+| windows         | contracts windows selection                      |
+
+### Launch the web server
+
+And launch the following command on your shell.
+
+Remark: both of previous configurations should be on /config folder.
+
+```{text}
+python server.py --config "/my_path/../QRT/config/server_config.json" --verbose --debug --formated
+```
+
+This command will launch the API. You can now, 
 
 ## Details
 
