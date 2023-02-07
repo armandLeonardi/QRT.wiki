@@ -147,8 +147,15 @@ In other way the algorithm no just focus on 2 or 3 closest contracts but on 10, 
 It select the more profitable one by computing the profitable ratio:
 
 $$R = max\\{\frac{price_i}{duraction_i} \\}_{t, t^{'}}$$
-as
-$$i \in \[1, N\]$$
+
+Sometime, more than one contract could have the higher ratio, then algorithm select the nearest.
+
+And, when the next contract was selected, all past contracts or contract with a start date smallest than current date as removed from principal table. Then, the selection time continuously reduce as the spaceship work.
+
+What are the consequence of a selection windows ?
+
+Of course a selection windows reduce the global income but also reduce the computing time. We choose to select the more profitable contract on a short sub list of contract even if an sub-path as localy more profitable.
+
 
 
 ## Future propositions
