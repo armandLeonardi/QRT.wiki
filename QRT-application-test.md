@@ -189,6 +189,6 @@ k-th individual
 - repeat previous actions until the score continue to increase.
 
 This is just a draft of heuristic approach, of course we can take in account many other constraint.
-
+For more precision you can check this link: [Genetic Algorithm](https://en.wikipedia.org/wiki/Genetic_algorithm)
 
 
