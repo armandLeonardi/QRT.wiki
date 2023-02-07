@@ -156,7 +156,9 @@ What are the consequence of a selection windows ?
 
 Of course a selection windows reduce the global income but also reduce the computing time. We choose to select the more profitable contract on a short sub list of contract even if an sub-path as localy more profitable.
 
+![](https://github.com/armandLeonardi/QRT/blob/main/img/qrt_schema.png)
 
+As show previous schema, we accept the first path P1 was less profitable than the second path P+1+P2+P3 in order to gain computing time.
 
 ## Future propositions
 
