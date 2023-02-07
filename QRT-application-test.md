@@ -115,7 +115,7 @@ And, the web server should be return this:
 
 #### Heavy payloads
 
-Web browser are not design to work with to much long url. Nevertheless, you can request QRT endpoint by using "request' python module:
+Web browser are not design to work with to much long url. Nevertheless, you can request QRT endpoint by using "request' python module directly on a script:
 
 ```{python}
 import json
@@ -131,11 +131,23 @@ response = requests.post(f"http://127.0.0.1:8080/spaceship/optimize?contracts={c
 end = datetime.datetime.now()
 print(end - start)  # display time elapse
 print(response.json())  # display the result (same as return on you browser)
-
 ```
 
+You should get the result on you python shell
 
 ## Details
+
+But, whats really happend under the hood ?
+
+The main problem, particulary for heavy payloads, is to optimize the income against a computing time.
+For light payload, we can selected the first contract (min start date) and when it finish, select the closet with the highest income.
+
+But, for large payloads, the computing was too long. Then you can drive the computing time with a 'selection windows'.
+In other way the algorithm no just focus on 2 or 3 closest contracts but on 10, 50 or whatever next future fares.
+It select the more profitable one by computing the profitable ratio like:
+
+$r=\frac{price}{duraction}$
+
 
 ## Future propositions
 
