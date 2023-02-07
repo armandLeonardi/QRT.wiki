@@ -144,9 +144,11 @@ For light payload, we can selected the first contract (min start date) and when 
 
 But, for large payloads, the computing was too long. Then you can drive the computing time with a 'selection windows'.
 In other way the algorithm no just focus on 2 or 3 closest contracts but on 10, 50 or whatever next future fares.
-It select the more profitable one by computing the profitable ratio like:
+It select the more profitable one by computing the profitable ratio:
 
-$$P_r=\frac{price}{duraction}$$
+$$R = max\{\frac{price_i}{duraction_i}\}_{t, t^{'}}$$
+as
+$$i \in \[1, N\], with N=$$total number of contracts 
 
 
 ## Future propositions
