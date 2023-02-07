@@ -92,6 +92,28 @@ python server.py --config "/my_path/../QRT/config/server_config.json" --verbose 
 
 This command will launch the API. You can now, 
 
+### POST request
+
+Two possibilites are allow:
+- for light payload;
+- for heavy payload (more than 10k contracts).
+
+But, in all cases, you must use the bellow url:
+
+```{text}
+http://127.0.0.1:8080/spaceship/optimize?contracts=[....YOUR LIST OF CONTRACTS HERE...]
+```
+By example:
+
+```{text}
+http://127.0.0.1:8080/spaceship/optimize?contracts=[{name:Contract1,start:0,duration:5,price:10},{name:Contract2,start:3,duration:7,price:14},{name:Contract3,start:5,duration:9,price:8},{name:Contract4,start:5,duration:9,price:7}]
+```
+
+And, the web server should be return this:
+
+
+#### Main.py script configuration
+
 ## Details
 
 ## Future propositions
