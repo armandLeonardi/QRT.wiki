@@ -1,1 +1,1 @@
-Hello, for any questions about this project -----> RTFM 
+Hello, for any questions about this project please see the documentation.
